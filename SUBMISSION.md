@@ -3,7 +3,7 @@
 - **Project Name:** GeckoPilot
 - **One-Line Pitch:** Autonomous CoinGecko Pro MCP Analyst & Solana Safety Agent that decomposes natural-language trading mandates into multi-step on-chain tool calls, quarantines rug risks, and anchors SHA-256 reasoning traces via Solana Memo.
 - **Track:** Track 4 — AI Agents (Long Tail: A CoinGecko API Hackathon on Solana)
-- **Live Demo URL:** https://geckopilot-agent.vercel.app (updating after Vercel deploy)
+- **Live Demo URL:** https://geckopilot-agent.vercel.app
 - **GitHub Repository:** https://github.com/TranDuy-eth/geckopilot-agent
 - **Demo Video File:** `demo/geckopilot-demo.mp4`
 
