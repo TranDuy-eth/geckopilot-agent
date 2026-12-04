@@ -1,5 +1,9 @@
 # GeckoPilot · Autonomous CoinGecko MCP + Solana AI Agent
 
+[![CI](https://github.com/TranDuy-eth/geckopilot-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/TranDuy-eth/geckopilot-agent/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**For judges:** [Judge guide (`JUDGES.md`)](JUDGES.md) · [Live app](https://geckopilot-agent.vercel.app)
+
 Built for **Long Tail: A CoinGecko API Hackathon on Solana — Track 4 (AI Agents)**.
 
 GeckoPilot is an autonomous multi-step AI Research & Execution Agent powered by a standards-compliant **CoinGecko + Solana Model Context Protocol (MCP) Server** (`POST /api/mcp`), **live Solana mainnet RPC inspection**, and **cryptographic Solana Memo trace attestation** (`MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr`).
